@@ -1,0 +1,610 @@
+{
+  "400001": {
+    "city": "Mumbai",
+    "flood_risk": 0.7,
+    "heat_risk": 0.45,
+    "aqi_risk": 0.6,
+    "cyclone_risk": 0.3,
+    "coastal_zone": 1
+  },
+  "400012": {
+    "city": "Mumbai",
+    "flood_risk": 0.88,
+    "heat_risk": 0.48,
+    "aqi_risk": 0.65,
+    "cyclone_risk": 0.3,
+    "coastal_zone": 0
+  },
+  "400022": {
+    "city": "Mumbai",
+    "flood_risk": 0.55,
+    "heat_risk": 0.44,
+    "aqi_risk": 0.58,
+    "cyclone_risk": 0.28,
+    "coastal_zone": 0
+  },
+  "400050": {
+    "city": "Mumbai",
+    "flood_risk": 0.38,
+    "heat_risk": 0.42,
+    "aqi_risk": 0.52,
+    "cyclone_risk": 0.32,
+    "coastal_zone": 1
+  },
+  "400051": {
+    "city": "Mumbai",
+    "flood_risk": 0.42,
+    "heat_risk": 0.43,
+    "aqi_risk": 0.54,
+    "cyclone_risk": 0.33,
+    "coastal_zone": 1
+  },
+  "400053": {
+    "city": "Mumbai",
+    "flood_risk": 0.6,
+    "heat_risk": 0.46,
+    "aqi_risk": 0.57,
+    "cyclone_risk": 0.29,
+    "coastal_zone": 0
+  },
+  "400063": {
+    "city": "Mumbai",
+    "flood_risk": 0.95,
+    "heat_risk": 0.5,
+    "aqi_risk": 0.68,
+    "cyclone_risk": 0.3,
+    "coastal_zone": 0
+  },
+  "400064": {
+    "city": "Mumbai",
+    "flood_risk": 0.9,
+    "heat_risk": 0.49,
+    "aqi_risk": 0.66,
+    "cyclone_risk": 0.3,
+    "coastal_zone": 0
+  },
+  "400068": {
+    "city": "Mumbai",
+    "flood_risk": 0.72,
+    "heat_risk": 0.47,
+    "aqi_risk": 0.62,
+    "cyclone_risk": 0.28,
+    "coastal_zone": 0
+  },
+  "400078": {
+    "city": "Mumbai",
+    "flood_risk": 0.8,
+    "heat_risk": 0.48,
+    "aqi_risk": 0.63,
+    "cyclone_risk": 0.3,
+    "coastal_zone": 0
+  },
+  "110001": {
+    "city": "Delhi",
+    "flood_risk": 0.42,
+    "heat_risk": 0.92,
+    "aqi_risk": 0.96,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "110003": {
+    "city": "Delhi",
+    "flood_risk": 0.38,
+    "heat_risk": 0.9,
+    "aqi_risk": 0.94,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "110006": {
+    "city": "Delhi",
+    "flood_risk": 0.75,
+    "heat_risk": 0.91,
+    "aqi_risk": 0.97,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "110018": {
+    "city": "Delhi",
+    "flood_risk": 0.35,
+    "heat_risk": 0.89,
+    "aqi_risk": 0.93,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "110044": {
+    "city": "Delhi",
+    "flood_risk": 0.8,
+    "heat_risk": 0.92,
+    "aqi_risk": 0.98,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "110051": {
+    "city": "Delhi",
+    "flood_risk": 0.72,
+    "heat_risk": 0.91,
+    "aqi_risk": 0.96,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "110085": {
+    "city": "Delhi",
+    "flood_risk": 0.4,
+    "heat_risk": 0.9,
+    "aqi_risk": 0.94,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "110092": {
+    "city": "Delhi",
+    "flood_risk": 0.68,
+    "heat_risk": 0.91,
+    "aqi_risk": 0.95,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "560001": {
+    "city": "Bengaluru",
+    "flood_risk": 0.4,
+    "heat_risk": 0.28,
+    "aqi_risk": 0.38,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "560008": {
+    "city": "Bengaluru",
+    "flood_risk": 0.62,
+    "heat_risk": 0.3,
+    "aqi_risk": 0.42,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "560011": {
+    "city": "Bengaluru",
+    "flood_risk": 0.55,
+    "heat_risk": 0.29,
+    "aqi_risk": 0.4,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "560034": {
+    "city": "Bengaluru",
+    "flood_risk": 0.55,
+    "heat_risk": 0.3,
+    "aqi_risk": 0.4,
+    "cyclone_risk": 0.05,
+    "coastal_zone": 0
+  },
+  "560038": {
+    "city": "Bengaluru",
+    "flood_risk": 0.7,
+    "heat_risk": 0.31,
+    "aqi_risk": 0.44,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "560047": {
+    "city": "Bengaluru",
+    "flood_risk": 0.35,
+    "heat_risk": 0.28,
+    "aqi_risk": 0.36,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "560076": {
+    "city": "Bengaluru",
+    "flood_risk": 0.78,
+    "heat_risk": 0.32,
+    "aqi_risk": 0.45,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "500001": {
+    "city": "Hyderabad",
+    "flood_risk": 0.55,
+    "heat_risk": 0.72,
+    "aqi_risk": 0.55,
+    "cyclone_risk": 0.1,
+    "coastal_zone": 0
+  },
+  "500008": {
+    "city": "Hyderabad",
+    "flood_risk": 0.7,
+    "heat_risk": 0.74,
+    "aqi_risk": 0.58,
+    "cyclone_risk": 0.1,
+    "coastal_zone": 0
+  },
+  "500016": {
+    "city": "Hyderabad",
+    "flood_risk": 0.48,
+    "heat_risk": 0.7,
+    "aqi_risk": 0.52,
+    "cyclone_risk": 0.1,
+    "coastal_zone": 0
+  },
+  "500032": {
+    "city": "Hyderabad",
+    "flood_risk": 0.42,
+    "heat_risk": 0.69,
+    "aqi_risk": 0.5,
+    "cyclone_risk": 0.1,
+    "coastal_zone": 0
+  },
+  "500038": {
+    "city": "Hyderabad",
+    "flood_risk": 0.65,
+    "heat_risk": 0.73,
+    "aqi_risk": 0.56,
+    "cyclone_risk": 0.1,
+    "coastal_zone": 0
+  },
+  "500081": {
+    "city": "Hyderabad",
+    "flood_risk": 0.35,
+    "heat_risk": 0.68,
+    "aqi_risk": 0.48,
+    "cyclone_risk": 0.09,
+    "coastal_zone": 0
+  },
+  "600001": {
+    "city": "Chennai",
+    "flood_risk": 0.72,
+    "heat_risk": 0.76,
+    "aqi_risk": 0.5,
+    "cyclone_risk": 0.58,
+    "coastal_zone": 1
+  },
+  "600002": {
+    "city": "Chennai",
+    "flood_risk": 0.68,
+    "heat_risk": 0.75,
+    "aqi_risk": 0.52,
+    "cyclone_risk": 0.56,
+    "coastal_zone": 1
+  },
+  "600020": {
+    "city": "Chennai",
+    "flood_risk": 0.85,
+    "heat_risk": 0.78,
+    "aqi_risk": 0.55,
+    "cyclone_risk": 0.6,
+    "coastal_zone": 1
+  },
+  "600040": {
+    "city": "Chennai",
+    "flood_risk": 0.55,
+    "heat_risk": 0.74,
+    "aqi_risk": 0.48,
+    "cyclone_risk": 0.54,
+    "coastal_zone": 0
+  },
+  "600042": {
+    "city": "Chennai",
+    "flood_risk": 0.9,
+    "heat_risk": 0.79,
+    "aqi_risk": 0.56,
+    "cyclone_risk": 0.62,
+    "coastal_zone": 1
+  },
+  "600096": {
+    "city": "Chennai",
+    "flood_risk": 0.48,
+    "heat_risk": 0.73,
+    "aqi_risk": 0.47,
+    "cyclone_risk": 0.52,
+    "coastal_zone": 0
+  },
+  "700001": {
+    "city": "Kolkata",
+    "flood_risk": 0.82,
+    "heat_risk": 0.65,
+    "aqi_risk": 0.72,
+    "cyclone_risk": 0.42,
+    "coastal_zone": 1
+  },
+  "700012": {
+    "city": "Kolkata",
+    "flood_risk": 0.85,
+    "heat_risk": 0.66,
+    "aqi_risk": 0.74,
+    "cyclone_risk": 0.42,
+    "coastal_zone": 1
+  },
+  "700027": {
+    "city": "Kolkata",
+    "flood_risk": 0.78,
+    "heat_risk": 0.64,
+    "aqi_risk": 0.7,
+    "cyclone_risk": 0.4,
+    "coastal_zone": 0
+  },
+  "700046": {
+    "city": "Kolkata",
+    "flood_risk": 0.88,
+    "heat_risk": 0.67,
+    "aqi_risk": 0.75,
+    "cyclone_risk": 0.44,
+    "coastal_zone": 1
+  },
+  "700064": {
+    "city": "Kolkata",
+    "flood_risk": 0.92,
+    "heat_risk": 0.68,
+    "aqi_risk": 0.76,
+    "cyclone_risk": 0.45,
+    "coastal_zone": 1
+  },
+  "700091": {
+    "city": "Kolkata",
+    "flood_risk": 0.7,
+    "heat_risk": 0.63,
+    "aqi_risk": 0.68,
+    "cyclone_risk": 0.38,
+    "coastal_zone": 0
+  },
+  "411001": {
+    "city": "Pune",
+    "flood_risk": 0.5,
+    "heat_risk": 0.55,
+    "aqi_risk": 0.45,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "411006": {
+    "city": "Pune",
+    "flood_risk": 0.62,
+    "heat_risk": 0.57,
+    "aqi_risk": 0.48,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "411014": {
+    "city": "Pune",
+    "flood_risk": 0.42,
+    "heat_risk": 0.54,
+    "aqi_risk": 0.44,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "411021": {
+    "city": "Pune",
+    "flood_risk": 0.38,
+    "heat_risk": 0.53,
+    "aqi_risk": 0.42,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "411045": {
+    "city": "Pune",
+    "flood_risk": 0.55,
+    "heat_risk": 0.56,
+    "aqi_risk": 0.46,
+    "cyclone_risk": 0.04,
+    "coastal_zone": 0
+  },
+  "380001": {
+    "city": "Ahmedabad",
+    "flood_risk": 0.3,
+    "heat_risk": 0.88,
+    "aqi_risk": 0.62,
+    "cyclone_risk": 0.08,
+    "coastal_zone": 0
+  },
+  "380006": {
+    "city": "Ahmedabad",
+    "flood_risk": 0.28,
+    "heat_risk": 0.87,
+    "aqi_risk": 0.6,
+    "cyclone_risk": 0.08,
+    "coastal_zone": 0
+  },
+  "380009": {
+    "city": "Ahmedabad",
+    "flood_risk": 0.45,
+    "heat_risk": 0.9,
+    "aqi_risk": 0.65,
+    "cyclone_risk": 0.08,
+    "coastal_zone": 0
+  },
+  "380015": {
+    "city": "Ahmedabad",
+    "flood_risk": 0.25,
+    "heat_risk": 0.86,
+    "aqi_risk": 0.58,
+    "cyclone_risk": 0.07,
+    "coastal_zone": 0
+  },
+  "380054": {
+    "city": "Ahmedabad",
+    "flood_risk": 0.22,
+    "heat_risk": 0.85,
+    "aqi_risk": 0.56,
+    "cyclone_risk": 0.07,
+    "coastal_zone": 0
+  },
+  "302001": {
+    "city": "Jaipur",
+    "flood_risk": 0.2,
+    "heat_risk": 0.9,
+    "aqi_risk": 0.56,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "302003": {
+    "city": "Jaipur",
+    "flood_risk": 0.18,
+    "heat_risk": 0.88,
+    "aqi_risk": 0.54,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "302012": {
+    "city": "Jaipur",
+    "flood_risk": 0.22,
+    "heat_risk": 0.91,
+    "aqi_risk": 0.57,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "302017": {
+    "city": "Jaipur",
+    "flood_risk": 0.15,
+    "heat_risk": 0.87,
+    "aqi_risk": 0.52,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "226001": {
+    "city": "Lucknow",
+    "flood_risk": 0.52,
+    "heat_risk": 0.82,
+    "aqi_risk": 0.76,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "226003": {
+    "city": "Lucknow",
+    "flood_risk": 0.58,
+    "heat_risk": 0.83,
+    "aqi_risk": 0.78,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "226010": {
+    "city": "Lucknow",
+    "flood_risk": 0.45,
+    "heat_risk": 0.8,
+    "aqi_risk": 0.74,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "226016": {
+    "city": "Lucknow",
+    "flood_risk": 0.62,
+    "heat_risk": 0.84,
+    "aqi_risk": 0.8,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "751001": {
+    "city": "Bhubaneswar",
+    "flood_risk": 0.65,
+    "heat_risk": 0.7,
+    "aqi_risk": 0.4,
+    "cyclone_risk": 0.78,
+    "coastal_zone": 1
+  },
+  "751002": {
+    "city": "Bhubaneswar",
+    "flood_risk": 0.6,
+    "heat_risk": 0.69,
+    "aqi_risk": 0.38,
+    "cyclone_risk": 0.75,
+    "coastal_zone": 1
+  },
+  "751010": {
+    "city": "Bhubaneswar",
+    "flood_risk": 0.55,
+    "heat_risk": 0.68,
+    "aqi_risk": 0.36,
+    "cyclone_risk": 0.72,
+    "coastal_zone": 0
+  },
+  "751024": {
+    "city": "Bhubaneswar",
+    "flood_risk": 0.7,
+    "heat_risk": 0.71,
+    "aqi_risk": 0.42,
+    "cyclone_risk": 0.8,
+    "coastal_zone": 1
+  },
+  "440001": {
+    "city": "Nagpur",
+    "flood_risk": 0.42,
+    "heat_risk": 0.82,
+    "aqi_risk": 0.5,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "440010": {
+    "city": "Nagpur",
+    "flood_risk": 0.48,
+    "heat_risk": 0.84,
+    "aqi_risk": 0.52,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "440022": {
+    "city": "Nagpur",
+    "flood_risk": 0.38,
+    "heat_risk": 0.8,
+    "aqi_risk": 0.48,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "462001": {
+    "city": "Bhopal",
+    "flood_risk": 0.38,
+    "heat_risk": 0.72,
+    "aqi_risk": 0.46,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "462003": {
+    "city": "Bhopal",
+    "flood_risk": 0.44,
+    "heat_risk": 0.74,
+    "aqi_risk": 0.48,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "462016": {
+    "city": "Bhopal",
+    "flood_risk": 0.32,
+    "heat_risk": 0.7,
+    "aqi_risk": 0.44,
+    "cyclone_risk": 0.02,
+    "coastal_zone": 0
+  },
+  "641001": {
+    "city": "Coimbatore",
+    "flood_risk": 0.3,
+    "heat_risk": 0.65,
+    "aqi_risk": 0.3,
+    "cyclone_risk": 0.2,
+    "coastal_zone": 0
+  },
+  "641004": {
+    "city": "Coimbatore",
+    "flood_risk": 0.28,
+    "heat_risk": 0.64,
+    "aqi_risk": 0.28,
+    "cyclone_risk": 0.18,
+    "coastal_zone": 0
+  },
+  "641041": {
+    "city": "Coimbatore",
+    "flood_risk": 0.25,
+    "heat_risk": 0.63,
+    "aqi_risk": 0.26,
+    "cyclone_risk": 0.18,
+    "coastal_zone": 0
+  },
+  "345001": {
+    "city": "Jaisalmer",
+    "flood_risk": 0.05,
+    "heat_risk": 0.96,
+    "aqi_risk": 0.2,
+    "cyclone_risk": 0.01,
+    "coastal_zone": 0
+  },
+  "345002": {
+    "city": "Jaisalmer",
+    "flood_risk": 0.04,
+    "heat_risk": 0.95,
+    "aqi_risk": 0.18,
+    "cyclone_risk": 0.01,
+    "coastal_zone": 0
+  }
+}
